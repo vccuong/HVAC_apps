@@ -7,7 +7,7 @@ velocity = st.number_input("Velocity (FPM)", value=800)
 
 area = cfm / velocity
 
-st.write(f"Required Area = {area:.2f} sq ft")
+
 tab1, tab2, tab3 = st.tabs([
     "Duct",
     "Pipe",
@@ -16,7 +16,7 @@ tab1, tab2, tab3 = st.tabs([
 
 with tab1:
     st.write("Duct sizing")
-
+    st.write(f"Required Area = {area:.2f} sq ft")
 with tab2:
     st.write("Pipe sizing")
 
